@@ -1,4 +1,5 @@
 И так тестовое задание, представлен прототип приложения рисующего геометрические фигуры на холсте...
+
 1. Роботоспособнь, прилагаю скрины 
 ![](http://ibin.co/2CVFtVbowmRm)  ![](http://ibin.co/2CVF6ljPbhfG) ![](http://ibin.co/2CVFJI8Xt5Kc) ![](http://ibin.co/2CVG3SweQmV0)
 2. Архитектура за основу взят паттерн mvc.
@@ -23,6 +24,5 @@ _____________
 ______________
  `select 'data'.'type' as 'type', 'data'.'value' as 'value' from 'data' group by 'type'  order by 'date' desc`
 
-
-
+Пришлось удалить коссые ковычки
 
