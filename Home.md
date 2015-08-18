@@ -21,7 +21,7 @@ _____________
 
 3. задача
 ______________
-> select `data`.`type` as `type`, `data`.`value` as `value` from `data` group by `type`  order by `date` desc
+ `select 'data'.'type' as 'type', 'data'.'value' as 'value' from 'data' group by 'type'  order by 'date' desc`
 
 
 
